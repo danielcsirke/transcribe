@@ -38,4 +38,4 @@ Each input `name.ext` produces `transcripts/name.txt`. Existing transcripts are 
 
 ## License
 
-MIT
+All rights reserved. See [LICENSE](LICENSE).
